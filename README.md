@@ -43,7 +43,7 @@ Wisdom Intercessor is the parent ecosystem and host platform. This repository ma
 Participation is voluntary. Read the charter, review the principles, raise questions, propose improvements, or contribute research and translations. Disagreement and good-faith criticism are welcome.
 
 Website: https://wisdomintercessor.com  
-Repository: https://github.com/WisdomIntercessor/The-Call-of-Eternal-Wisdom
+Repository: https://github.com/Wisdom-Intercessor/The-Call-of-Eternal-Wisdom
 
 ## Document status
 
